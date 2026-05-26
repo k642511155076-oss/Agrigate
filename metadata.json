@@ -1,0 +1,6 @@
+{
+  "name": "Nông Sản Sạch – Kết Nối Bền Vững",
+  "description": "Nền tảng kết nối trực tiếp nông dân và doanh nghiệp thu mua, cung cấp cẩm nang xuất khẩu, theo dõi vận chuyển và quản lý chất lượng nông sản sạch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
